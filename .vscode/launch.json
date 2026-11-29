@@ -6,6 +6,20 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Friends_And_The_Restaurant_1729D",
+            "request": "launch",
+            "mainClass": "Friends_And_The_Restaurant_1729D",
+            "projectName": "JavaCodes_7c8235fa"
+        },
+        {
+            "type": "java",
+            "name": "Number_Of_Operations_To_Make_Network_Connected",
+            "request": "launch",
+            "mainClass": "Leetcode.Number_Of_Operations_To_Make_Network_Connected",
+            "projectName": "JavaCodes_7c8235fa"
+        },
+        {
+            "type": "java",
             "name": "Swim_In_Rising_Water",
             "request": "launch",
             "mainClass": "Leetcode.Swim_In_Rising_Water",
