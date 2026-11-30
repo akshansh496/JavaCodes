@@ -6,6 +6,20 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Virus_1704C",
+            "request": "launch",
+            "mainClass": "Virus_1704C",
+            "projectName": "JavaCodes_7c8235fa"
+        },
+        {
+            "type": "java",
+            "name": "Most_Stones_Removed_With_Same_Row_Column",
+            "request": "launch",
+            "mainClass": "Leetcode.Most_Stones_Removed_With_Same_Row_Column",
+            "projectName": "JavaCodes_7c8235fa"
+        },
+        {
+            "type": "java",
             "name": "Friends_And_The_Restaurant_1729D",
             "request": "launch",
             "mainClass": "Friends_And_The_Restaurant_1729D",
