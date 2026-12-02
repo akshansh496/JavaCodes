@@ -6,6 +6,20 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Mirror_Grid_1703E",
+            "request": "launch",
+            "mainClass": "Mirror_Grid_1703E",
+            "projectName": "JavaCodes_7c8235fa"
+        },
+        {
+            "type": "java",
+            "name": "Smallest_String_With_Swaps",
+            "request": "launch",
+            "mainClass": "Leetcode.Smallest_String_With_Swaps",
+            "projectName": "JavaCodes_7c8235fa"
+        },
+        {
+            "type": "java",
             "name": "Ugly_Number3",
             "request": "launch",
             "mainClass": "Leetcode.Ugly_Number3",
