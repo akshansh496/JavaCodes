@@ -6,6 +6,27 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Stone_Age_Problem_1679B",
+            "request": "launch",
+            "mainClass": "Stone_Age_Problem_1679B",
+            "projectName": "JavaCodes_7c8235fa"
+        },
+        {
+            "type": "java",
+            "name": "Binary_Deque_1692E",
+            "request": "launch",
+            "mainClass": "Binary_Deque_1692E",
+            "projectName": "JavaCodes_7c8235fa"
+        },
+        {
+            "type": "java",
+            "name": "First_Matching_Characters_From_Both_Ends",
+            "request": "launch",
+            "mainClass": "Leetcode.First_Matching_Characters_From_Both_Ends",
+            "projectName": "JavaCodes_7c8235fa"
+        },
+        {
+            "type": "java",
             "name": "Mirror_Grid_1703E",
             "request": "launch",
             "mainClass": "Mirror_Grid_1703E",
