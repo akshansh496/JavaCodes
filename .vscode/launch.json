@@ -6,6 +6,27 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Product_Of_Array_Except_Self",
+            "request": "launch",
+            "mainClass": "Leetcode.Product_Of_Array_Except_Self",
+            "projectName": "JavaCodes_7c8235fa"
+        },
+        {
+            "type": "java",
+            "name": "Dolce_Vita_1671C",
+            "request": "launch",
+            "mainClass": "Dolce_Vita_1671C",
+            "projectName": "JavaCodes_7c8235fa"
+        },
+        {
+            "type": "java",
+            "name": "Resulting_String_After_Adjacent_removal",
+            "request": "launch",
+            "mainClass": "Leetcode.Resulting_String_After_Adjacent_removal",
+            "projectName": "JavaCodes_7c8235fa"
+        },
+        {
+            "type": "java",
             "name": "Stone_Age_Problem_1679B",
             "request": "launch",
             "mainClass": "Stone_Age_Problem_1679B",
