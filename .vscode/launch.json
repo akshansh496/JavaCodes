@@ -6,6 +6,20 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Make_Them_Equal_1594C",
+            "request": "launch",
+            "mainClass": "Make_Them_Equal_1594C",
+            "projectName": "JavaCodes_7c8235fa"
+        },
+        {
+            "type": "java",
+            "name": "String_Compression",
+            "request": "launch",
+            "mainClass": "Leetcode.String_Compression",
+            "projectName": "JavaCodes_7c8235fa"
+        },
+        {
+            "type": "java",
             "name": "Product_Of_Array_Except_Self",
             "request": "launch",
             "mainClass": "Leetcode.Product_Of_Array_Except_Self",
