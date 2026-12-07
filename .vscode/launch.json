@@ -6,6 +6,20 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Minimum_number_of_Food_buckets_To_Feed_hamsters",
+            "request": "launch",
+            "mainClass": "Leetcode.Minimum_number_of_Food_buckets_To_Feed_hamsters",
+            "projectName": "JavaCodes_7c8235fa"
+        },
+        {
+            "type": "java",
+            "name": "Grandma_Capa_knits_Scarf1582C",
+            "request": "launch",
+            "mainClass": "Grandma_Capa_knits_Scarf1582C",
+            "projectName": "JavaCodes_7c8235fa"
+        },
+        {
+            "type": "java",
             "name": "Make_Them_Equal_1594C",
             "request": "launch",
             "mainClass": "Make_Them_Equal_1594C",
