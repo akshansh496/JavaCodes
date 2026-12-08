@@ -6,6 +6,20 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Stable_Groups_1593C",
+            "request": "launch",
+            "mainClass": "Stable_Groups_1593C",
+            "projectName": "JavaCodes_7c8235fa"
+        },
+        {
+            "type": "java",
+            "name": "Minimum_Average_Distance",
+            "request": "launch",
+            "mainClass": "Leetcode.Minimum_Average_Distance",
+            "projectName": "JavaCodes_7c8235fa"
+        },
+        {
+            "type": "java",
             "name": "Minimum_number_of_Food_buckets_To_Feed_hamsters",
             "request": "launch",
             "mainClass": "Leetcode.Minimum_number_of_Food_buckets_To_Feed_hamsters",
