@@ -6,6 +6,27 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Max_Product_Of_Three_Elements_After_One_Replacement",
+            "request": "launch",
+            "mainClass": "Leetcode.Max_Product_Of_Three_Elements_After_One_Replacement",
+            "projectName": "JavaCodes_7c8235fa"
+        },
+        {
+            "type": "java",
+            "name": "Prinzessin_der_Verurteilung_1536B",
+            "request": "launch",
+            "mainClass": "Prinzessin_der_Verurteilung_1536B",
+            "projectName": "JavaCodes_7c8235fa"
+        },
+        {
+            "type": "java",
+            "name": "GasStation",
+            "request": "launch",
+            "mainClass": "Leetcode.GasStation",
+            "projectName": "JavaCodes_7c8235fa"
+        },
+        {
+            "type": "java",
             "name": "Stable_Groups_1593C",
             "request": "launch",
             "mainClass": "Stable_Groups_1593C",
