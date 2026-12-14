@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Replace_Elements_In_Array",
+            "request": "launch",
+            "mainClass": "Leetcode.Replace_Elements_In_Array",
+            "projectName": "JavaCodes_7c8235fa"
+        },
+        {
+            "type": "java",
             "name": "Max_Product_Of_Three_Elements_After_One_Replacement",
             "request": "launch",
             "mainClass": "Leetcode.Max_Product_Of_Three_Elements_After_One_Replacement",
